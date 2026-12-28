@@ -31,7 +31,7 @@ anand@dev:~$ cat profile.json
 {
   "name"        : "Anand Verma",
   "role"        : "Senior Full Stack Engineer (SDE-3)",
-  "experience"  : "7 yrs  ·  3.5+ yrs leading a 10-engineer team",
+  "experience"  : "7 yrs · led 9–10 engineers"",
   "focus"       : "Data-heavy React UIs first, backed by APIs and AI I build myself",
   "superpower"  : "Making data-heavy apps feel instant",
   "frontend"    : ["React", "TypeScript", "Redux Toolkit", "TanStack Query", "Zustand", "Module Federation", "Storybook"],
